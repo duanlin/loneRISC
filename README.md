@@ -13,11 +13,12 @@ up to 3 levels coherency cache structure<br/>
 optional tightly coupled memory support<br/>
 built-in cluster and system spinlock<br/>
 optional MPU with protected memory space<br/>
-optional APU with virtual memory translation<br/>
+optional APU with virtual address translation<br/>
 32bits VA translate to PA with 1-2 levels<br/>
 32bits VA mapped to 37bits PA in maximum<br/>
 41bits VA translate to PA with 1-3 levels<br/>
 41bits VA mapped to 51bits PA in maximum<br/>
 low power waiting mode as system barrier<br/>
-hypervisor mode virtual machine<br/>
+hypervisor mode virtual machine support<br/>
+2nd stage VA translation in hypervisor<br/>
 secure monitor and trust zone<br/>
